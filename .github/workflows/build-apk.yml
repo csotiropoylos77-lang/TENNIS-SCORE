@@ -29,7 +29,7 @@ jobs:
 
       - name: Extract and build
         run: |
-          unzip -o TENNIS_SCORE_ANDROID_PROJECT.zip -d appsrc
+          unzip -o TENNIS_SCORE_ANDROID_PROJECT.zip -
           cd appsrc
           npm install
           npm run build
@@ -39,7 +39,7 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
 
-      - name: Upload APK
+      - name: unzip -o 'TENNIS_SCORE_ANDROID_PROJECT(1)(2).zip' -d appsrc
         uses: actions/upload-artifact@v4
         with:
           name: TENNIS-SCORE-APK
